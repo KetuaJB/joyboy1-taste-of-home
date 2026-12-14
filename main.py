@@ -6,9 +6,9 @@ import os
 MAX_CHARS = 200
 
 LINE = (
-    "★ Mom's chicken soup: simmer the bones an hour, stir back "
-    "a spoon of skimmed fat, finish with lemon — tastes like "
-    "Sunday, argues like family."
+    "★ Grandma's rendang: toast the coconut until it smells like "
+    "burnt sugar, then hide the good pieces under the rice — "
+    "she counted them, and so did we."
 )
 
 
