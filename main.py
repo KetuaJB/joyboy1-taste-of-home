@@ -6,10 +6,10 @@ import os
 MAX_CHARS = 200
 
 LINE = (
-    "Dad's sate ayam: fan charcoal till peanut-glazed chicken "
-    "blisters, smokes and drips, then rest it in sweet kecap, lime "
-    "and raw shallots — he called each charred edge 'quality "
-    "control' and ate six."
+    "Dad's sate ayam: turn skewers three times over fanned "
+    "charcoal, peanut-glaze only on the last turn so it lacquers, "
+    "blisters and smokes, then kecap, lime and shallots — his "
+    "'quality control' ate six."
 )
 
 
