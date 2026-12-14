@@ -6,9 +6,10 @@ import os
 MAX_CHARS = 200
 
 LINE = (
-    "★ Grandma's rendang: toast the coconut until it smells like "
-    "burnt sugar, then hide the good pieces under the rice — "
-    "she counted them, and so did we."
+    "Dad's sate ayam: fan charcoal till peanut-glazed chicken "
+    "blisters, smokes and drips, then rest it in sweet kecap, lime "
+    "and raw shallots — he called each charred edge 'quality "
+    "control' and ate six."
 )
 
 
