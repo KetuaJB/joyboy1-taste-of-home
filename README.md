@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/KetuaJB/joyboy1-taste-of-home/rank.svg)](https://make.fun/bounty/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4)
 [![reward](https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/KetuaJB/joyboy1-taste-of-home/reward.svg)](https://make.fun/bounty/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4)
 
-One home recipe line: Dad's sate ayam, peanut-glazed chicken blistered over fanned charcoal and rested in sweet kecap, lime and raw shallots — every charred edge was his 'quality control'.
+One home recipe line: Dad's sate ayam, skewers turned three times over fanned charcoal, peanut glaze only on the last turn so it lacquers and blisters, then kecap, lime and shallots — his 'quality control' ate six.
 
 ## Run it
 
