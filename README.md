@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/KetuaJB/joyboy1-taste-of-home/rank.svg)](https://make.fun/bounty/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4)
 [![reward](https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/KetuaJB/joyboy1-taste-of-home/reward.svg)](https://make.fun/bounty/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4)
 
-One home recipe line: Grandma's rendang, coconut toasted until it smells like burnt sugar, the good pieces hidden under the rice — she counted them, and so did we.
+One home recipe line: Dad's sate ayam, peanut-glazed chicken blistered over fanned charcoal and rested in sweet kecap, lime and raw shallots — every charred edge was his 'quality control'.
 
 ## Run it
 
